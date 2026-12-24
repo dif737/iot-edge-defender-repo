@@ -1,0 +1,6 @@
+setting,n_features,test_macro_f1
+all_incl_artefacts,19,0.9997332683757452
+strict_minus_top0,15,0.7309222344188786
+strict_minus_top1,14,0.5961359357774993
+strict_minus_top3,12,0.5028916808340759
+strict_minus_top5,10,0.24261946557416525

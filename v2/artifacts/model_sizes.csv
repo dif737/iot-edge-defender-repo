@@ -1,0 +1,6 @@
+model,path,size_bytes,size_kib,size_mib,n_params
+ONNX_INT8_dynamic,/content/drive/MyDrive/iot-edge-defender-edgeiiotset/v2/artifacts/cnn1d_model_qint8.onnx,18840,18.3984375,0.01796722412109375,6614
+ONNX_INT8_static,/content/drive/MyDrive/iot-edge-defender-edgeiiotset/v2/artifacts/cnn1d_model_qint8_static.onnx,22678,22.146484375,0.021627426147460938,7012
+ONNX_OPT,/content/drive/MyDrive/iot-edge-defender-edgeiiotset/v2/artifacts/cnn1d_model_opt.onnx,28417,27.7509765625,0.027100563049316406,6602
+ONNX_FP32,/content/drive/MyDrive/iot-edge-defender-edgeiiotset/v2/artifacts/cnn1d_model.onnx,39850,38.916015625,0.03800392150878906,6602
+RandomForest,/content/drive/MyDrive/iot-edge-defender-edgeiiotset/v2/artifacts/rf_model.joblib,409161,399.5712890625,0.39020633697509766,2628

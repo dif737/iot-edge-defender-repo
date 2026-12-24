@@ -1,0 +1,22 @@
+{
+  "test_share_seen_in_train": 0.9685711770402324,
+  "vectors_with_conflicting_labels": 2,
+  "unique_vectors_per_class": {
+    "DDoS_ICMP": 2,
+    "DDoS_TCP": 4,
+    "DDoS_UDP": 1913,
+    "Normal": 67
+  },
+  "macro_f1_all_test": 0.7309222344188786,
+  "n_novel_test": 357,
+  "novel_support": {
+    "DDoS_ICMP": 0,
+    "DDoS_TCP": 0,
+    "DDoS_UDP": 357,
+    "Normal": 0
+  },
+  "novel_classes_scored": [
+    "DDoS_UDP"
+  ],
+  "macro_f1_novel_only": 1.0
+}

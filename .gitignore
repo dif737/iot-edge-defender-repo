@@ -1,0 +1,17 @@
+data/raw/
+data/external/
+*.csv
+!v2/artifacts/*.csv
+*.parquet
+*.zip
+*.tar.gz
+*.pt
+*.pth
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+v2/artifacts/audit_runs/
+v2/artifacts/*.npy
+v2/artifacts/bench_worker.py
+v2/artifacts/memory_worker.py
+.env

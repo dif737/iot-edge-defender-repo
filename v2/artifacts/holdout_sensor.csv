@@ -1,0 +1,11 @@
+held_out,n,false_positive_rate
+Distance.csv,1984,0.0
+Flame_Sensor.csv,1978,0.0005055611729019212
+Heart_Rate.csv,1978,0.0010111223458038423
+IR_Receiver.csv,1974,0.0
+Modbus.csv,6,1.0
+Soil_Moisture.csv,1976,0.0005060728744939271
+Sound_Sensor.csv,1981,0.0
+Temperature_and_Humidity.csv,1982,0.0075681130171543895
+Water_Level.csv,1975,0.0
+phValue.csv,1980,0.000505050505050505

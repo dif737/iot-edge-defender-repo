@@ -1,0 +1,14 @@
+held_out_file,n_train,n_test,macro_f1,recall_per_class,evaluable,recall_temporal_same_file,share_vectors_seen_in_train
+DDoS_ICMP_Flood_attack.csv,57427,19801,,non évaluable (classe absente du train),False,0.9996676636756398,1.0
+DDoS_TCP_SYN_Flood_attack.csv,57423,19805,,non évaluable (classe absente du train),False,1.0,0.0001009845998485231
+DDoS_UDP_Flood_attack.csv,57420,19808,,non évaluable (classe absente du train),False,0.12378640776699029,0.9034733441033925
+Distance.csv,75244,1984,1.0,"{""Normal"": 1.0}",True,1.0,0.9369959677419355
+Flame_Sensor.csv,75250,1978,0.9997471554993679,"{""Normal"": 0.9995}",True,0.9966442953020134,0.9388270980788676
+Heart_Rate.csv,75250,1978,0.9994941831057157,"{""Normal"": 0.999}",True,1.0,0.9337714863498483
+IR_Receiver.csv,75254,1974,1.0,"{""Normal"": 1.0}",True,1.0,0.9321175278622087
+Modbus.csv,77222,6,0.0,"{""Normal"": 0.0}",True,,1.0
+Soil_Moisture.csv,75252,1976,0.9997468995191091,"{""Normal"": 0.9995}",True,1.0,0.9397773279352226
+Sound_Sensor.csv,75247,1981,1.0,"{""Normal"": 1.0}",True,1.0,0.93891973750631
+Temperature_and_Humidity.csv,75246,1982,0.997724399494311,"{""Normal"": 0.9955}",True,0.9966777408637874,0.8213925327951564
+Water_Level.csv,75253,1975,1.0,"{""Normal"": 1.0}",True,1.0,0.9387341772151899
+phValue.csv,75248,1980,0.9997474109623642,"{""Normal"": 0.9995}",True,1.0,0.9328282828282828
