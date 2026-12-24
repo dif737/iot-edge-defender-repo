@@ -4,15 +4,17 @@ Détection par paquet de trois attaques DDoS (ICMP, TCP, UDP) et du trafic norma
 Baseline Random Forest, MLP et CNN-1D, export ONNX, dashboard Streamlit avec journal d'audit.
 
 Projet du module *IA pour la Cybersécurité*, EMSI, 2026-2027.
-Ayoub Dif et Mohamed Saidi (5CIRG2), encadrés par Pr. Idriss Mimoun.
+Ayoub Dif et Mohamed Saidi (5CIRG2), encadrés par Pr. Idriss Moumen.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dif737/iot-edge-defender-repo/blob/main/IoT_Edge_Defender_v2_A.D_M.S.ipynb)
 
 ## 1. Installation
 
-Prérequis : Python 3.13 et Git. Le dataset complet n'est **pas** nécessaire pour la démo.
+Prérequis : Python 3.10+ (testé sous Colab / Python 3.13) et Git. Le dataset complet n'est **pas** nécessaire pour la démo.
 
 ```bash
-git clone <URL-du-depot>
-cd iot-edge-defender
+git clone https://github.com/dif737/iot-edge-defender-repo.git
+cd iot-edge-defender-repo
 python -m venv .venv
 source .venv/bin/activate          # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
@@ -21,11 +23,13 @@ pip install -r requirements.txt
 ## 2. Lancer le dashboard
 
 ```bash
-bash scripts/run_app.sh            # Windows : scripts\run_app.bat
+streamlit run app.py
+# Si exécuté hors du dossier Drive :
+# IOT_DIR=/content/drive/MyDrive/iot-edge-defender-edgeiiotset streamlit run app.py
 ```
 
-Ouvrir http://localhost:8501, puis charger un CSV contenant les 15 colonnes du modèle
-(par exemple `tests/data/sample_synthetic.csv`).
+Ouvrir `http://localhost:8501`, puis charger un CSV contenant les 15 colonnes du modèle
+(par exemple `v2/artifacts/demo_test_batch.csv` ou `v2/artifacts/demo_unseen.csv`).
 
 ## 3. Lancer les tests
 
@@ -39,7 +43,8 @@ pytest -q tests
 - Conditions d'utilisation annoncées par les auteurs : usage libre pour la recherche académique ;
   usage commercial soumis à l'accord du Dr Mohamed Amine Ferrag. Voir aussi
   https://ieee-dataport.org/documents/edge-iiotset-new-comprehensive-realistic-cyber-security-dataset-iot-and-iiot-applications
-- Les données brutes ne sont pas redistribuées dans ce dépôt.
+- Les données brutes et `data/external/test.csv` (332 Mo, hors limite GitHub de 100 Mo) ne sont pas
+  redistribuées dans ce dépôt ; ils restent hébergés sur Google Drive (`/content/drive/MyDrive/iot-edge-defender-edgeiiotset`).
 - Citation : M. A. Ferrag, O. Friha, D. Hamouda, L. Maglaras, H. Janicke, "Edge-IIoTset",
   IEEE Access, vol. 10, p. 40281-40306, 2022.
 
@@ -61,16 +66,13 @@ avec une marge écartée entre les ensembles. Le scaler est ajusté sur le train
 | val | 2845 | 2940 | 2947 | 2597 |
 | test | 3009 | 2827 | 2884 | 2639 |
 
-### Préparation
-Télécharger et décompresser le dataset dans `data/raw/`, puis :
-
-```bash
-python scripts/prepare_data.py --raw data/raw --out v2/processed_rebuilt
-```
+### Préparation et évaluation externe
+Les scripts `preprocessing.py` et `evaluate_external.py` sont fournis à la racine du dépôt.
+Pour l'évaluation externe sur le fichier complet, pointer vers `data/external/test.csv` depuis Google Drive.
 
 ## 5. Réentraînement
-Le notebook `notebooks/IoT_Edge_Defender_v2.ipynb` est prévu pour Google Colab
-(`pip install -r requirements-train.txt`). Adapter le chemin du projet (variable `IOT_DIR`).
+Le notebook `IoT_Edge_Defender_v2_A.D_M.S.ipynb` est prévu pour Google Colab (`pip install -r requirements.txt`).
+Adapter le chemin du projet (`IOT_DIR`) si nécessaire.
 
 ## 6. Résultats et limites
 
